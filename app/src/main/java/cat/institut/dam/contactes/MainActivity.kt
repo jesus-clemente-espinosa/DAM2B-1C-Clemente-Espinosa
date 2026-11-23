@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 
+import org.json.JSONObject
 /**
  * MainActivity — la llista de contactes.
  *
