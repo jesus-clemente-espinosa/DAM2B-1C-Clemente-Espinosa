@@ -79,6 +79,8 @@ class ContacteDetallActivity : AppCompatActivity() {
             startActivity(intent)
         } catch (e: ActivityNotFoundException) {
             Toast.makeText(this, R.string.error_app_no_disponible, Toast.LENGTH_LONG).show()
+        } catch (e: SecurityException) {
+            Toast.makeText(this, R.string.error_app_no_disponible, Toast.LENGTH_LONG).show()
         }
     }
 
